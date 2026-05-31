@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+/package-lock.json
+yarn.lock
+pnpm.lock
+
+# Build outputs
+dist/
+.cache/
+.vite/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
